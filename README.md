@@ -1,9 +1,9 @@
 # Impact of Indexing on MongoDB Query Performance for Student Academic Performance Data
 
 ## Project Files
-- `MongoDB_Implementation.ipynb`: Complete implementation and experimental code.
+- `SEG2102.ipynb`: Complete implementation and experimental code.
 - `Student_performance_data.csv`: Dataset used for the experiments.
-- `screenshots/`: Screenshots of actual code execution and experimental results.
+- `screenshots.docs`: Screenshots of actual code execution and experimental results.
 
 ## How to Run
 1. Download or clone this repository.
