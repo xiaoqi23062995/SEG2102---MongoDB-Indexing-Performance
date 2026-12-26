@@ -3,7 +3,7 @@
 ## Project Files
 - `SEG2102_FA.ipynb`: Complete implementation and experimental code.
 - `Student_performance_data _.csv`: Dataset used for the experiments.
-- `screenshots.docs`: Screenshots of code execution and experimental results.
+- `screenshots.docx`: Screenshots of code execution and experimental results.
 
 ## How to Run
 1. Download or clone this repository.
